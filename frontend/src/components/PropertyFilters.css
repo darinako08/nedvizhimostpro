@@ -1,0 +1,131 @@
+.property-filters {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.filters-header h3 {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.toggle-filters-btn {
+  background: none;
+  border: none;
+  color: #3498db;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 5px 10px;
+}
+
+.filters-form {
+  display: none;
+}
+
+.filters-form.show {
+  display: block;
+}
+
+.filter-group {
+  margin-bottom: 15px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #7f8c8d;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.filter-group input,
+.filter-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52,152,219,0.1);
+}
+
+.filter-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.search-input {
+  font-size: 16px !important;
+  padding: 12px !important;
+}
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filters-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.apply-filters-btn,
+.reset-filters-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.apply-filters-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+}
+
+.apply-filters-btn:hover {
+  background: #2980b9;
+}
+
+.reset-filters-btn {
+  background: white;
+  color: #7f8c8d;
+  border: 1px solid #ddd;
+}
+
+.reset-filters-btn:hover {
+  background: #f8f9fa;
+}
+
+@media (max-width: 768px) {
+  .filters-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .filters-actions {
+    flex-direction: column;
+  }
+  
+  .apply-filters-btn,
+  .reset-filters-btn {
+    width: 100%;
+  }
+}
